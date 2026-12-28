@@ -1,0 +1,6 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Local state files (should not be committed)
+.config/contrib-check/
