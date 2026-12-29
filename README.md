@@ -10,6 +10,11 @@ First-time contributors can miss repository-specific checks because required ste
 
 The program only reads the contribution guide. It does not edit the target repository or run commands written in the guide. It needs Python 3 and has no third-party dependencies. It currently recognizes checkbox lines such as `- [ ] Run tests` and `* [x] Update docs`.
 
+## AI Tools used
+
+I used gemma4::12b model from ollama through the codex extension available in the vscode
+
+
 ## Download and run
 
 1. Install Python 3 if it is not already installed. Check with `python3 --version` (on Windows, `py --version`).
